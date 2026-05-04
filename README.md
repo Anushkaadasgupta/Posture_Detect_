@@ -126,7 +126,7 @@ AD_Posture_Detect/
 ## ⚙️ Installation
 
 ```id="i1"
-git clone https://github.com/your-username/Posture_Detect_.git
+git clone https://github.com/Anushkaadasgupta/Posture_Detect_.git
 cd Posture_Detect_
 ```
 
