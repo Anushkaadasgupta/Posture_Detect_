@@ -1,0 +1,8 @@
+mediapipe==0.10.14
+opencv-python==4.13.0.92
+numpy
+pandas
+joblib
+scikit-learn
+matplotlib
+seaborn

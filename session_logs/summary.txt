@@ -1,0 +1,7 @@
+MODEL SUMMARY
+========================================
+Accuracy  : 1.000
+Precision : 1.000
+Recall    : 1.000
+F1 Score  : 1.000
+AUC       : 1.000
